@@ -33,8 +33,8 @@ importers:
         specifier: ^4.0.0
         version: 4.0.0
       sowpods-six:
-        specifier: ^3.0.0
-        version: 3.0.0
+        specifier: ^4.0.0
+        version: 4.0.0
     devDependencies:
       '@biomejs/biome':
         specifier: 2.6.9
@@ -1653,9 +1653,9 @@ packages:
     resolution: {integrity: sha512-Mv9GweNNyh67knqcAZAAkCL2hYC9wsXGKuSsTaRvtZ1J9NLoKGAW+umyj3A+kM/N4ODu8e24w/PLRfKy4AhKcA==}
     engines: {node: 22 || 24 || >=26}
 
-  sowpods-six@3.0.0:
-    resolution: {integrity: sha512-WC9HeEPMwaGzsYc8yi0A3hitxPkvx1SeNoCcM4i2s13ruulYEsEC2dUMTLJmE7Lk1Xx97w5XaDyhsYFwBErdeg==}
-    engines: {node: 18 || >=20}
+  sowpods-six@4.0.0:
+    resolution: {integrity: sha512-TZU4WEsPpPiT3dZFTl/EZTGehlunPx4epB3TiZ8Nt+fp5zojyZk3Un/J2e/6w7vl+6xj2Bwr8t81Y4G9wKjn7w==}
+    engines: {node: ^22.12.0 || 24 || >=26}
 
   spawn-error-forwarder@1.0.0:
     resolution: {integrity: sha512-gRjMgK5uFjbCvdibeGJuy3I5OYz6VLoVdsOJdA6wV0WlfQVLFueoqMxwwYD9RODdgb6oUIvlRlsyFSiQkMKu0g==}
@@ -3371,7 +3371,7 @@ snapshots:
 
   sowpods-five@4.0.0: {}
 
-  sowpods-six@3.0.0: {}
+  sowpods-six@4.0.0: {}
 
   spawn-error-forwarder@1.0.0: {}
 
